@@ -24,4 +24,4 @@ I’m an AI Systems Developer focused on multi-agent architectures, low-latency 
 
 * **Website / Portfolio:** [eitan-begayev](https://eitan-begayev.netlify.app/)
 * **LinkedIn:** [eitan-begayev](https://www.linkedin.com/in/eitan-begayev)
-* **Email:** eitan12312@gmail.com
+* **Email:** eitanmakes@gmail.com
