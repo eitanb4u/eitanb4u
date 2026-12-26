@@ -53,6 +53,6 @@ An interactive "workbench" site in English and Hebrew. It picks the visitor's la
 
 - **AI:** LLM APIs (Claude, OpenAI, Gemini, DeepSeek), vision models, MCP, prompt design
 - **Frontend:** React, React Native / Expo, Next.js, Astro, TypeScript
-- **Backend & data:** Supabase (Postgres, auth, row-level security), Prisma, Node.js, Cloudflare Workers
+- **Backend & data:** Supabase (Postgres, auth, row-level security), Node.js, Cloudflare Workers
 - **Desktop:** Tauri, Rust
 - **Tooling:** GitHub Actions, Vite, Jest
